@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ht">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef7ff">
+  <meta name="description" content="Teste yon sesyon checkout Tèt Sous nan sandbox lokal la.">
+  <title>Sandbox checkout — Tèt Sous</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="payment-page">
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Tèt Sous, paj dakèy">
+      <span class="brand-mark" aria-hidden="true">t</span>
+      tèt sous<span class="wordmark-period">.</span>
+    </a>
+    <a class="nav-cta" href="index.html#shop">Retounen nan pwodwi yo <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="checkout-main sandbox-main">
+    <div class="checkout-heading">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> Sandbox lokal</p>
+      <h1>Tès checkout <span>demonstrasyon.</span></h1>
+      <p>Ekran sa a sèlman simile yon repons peman. Li pa konekte ak MonCash oswa NatCash, li pa voye kòmand, epi li pa deplase lajan.</p>
+    </div>
+
+    <p class="checkout-error" id="sandbox-error" role="alert" hidden></p>
+
+    <section class="checkout-panel sandbox-panel" id="sandbox-content" hidden>
+      <div class="demo-notice">
+        <strong>Pa antre enfòmasyon peman</strong>
+        <span>Pa gen nimewo telefòn, PIN, modpas, oswa done kat ki nesesè pou tès sa a.</span>
+      </div>
+
+      <div class="sandbox-order">
+        <p class="eyebrow">Rezime tès la</p>
+        <h2 id="sandbox-product"></h2>
+        <p id="sandbox-description"></p>
+        <div class="summary-line"><span>Metòd demonstrasyon</span><strong id="sandbox-method"></strong></div>
+        <div class="summary-total"><span>Total demonstrasyon</span><strong id="sandbox-total"></strong></div>
+      </div>
+
+      <input id="sandbox-session-id" type="hidden">
+      <p class="checkout-status" id="sandbox-status" role="status" aria-live="polite"></p>
+      <div class="sandbox-actions" id="sandbox-actions" hidden>
+        <button class="button button-dark" type="button" data-decision="approve" data-online>Simile peman reyisi</button>
+        <button class="button button-outline sandbox-decline" type="button" data-decision="decline" data-online>Simile peman echwe</button>
+        <button class="button button-dark" type="button" data-decision="confirm" data-cash hidden>Simile konfimasyon kòmand</button>
+        <button class="sandbox-cancel" type="button" data-decision="cancel" data-online>Anile tès la</button>
+      </div>
+      <div class="sandbox-result" id="sandbox-result" hidden>
+        <a class="button button-dark" href="index.html#shop">Retounen nan pwodwi yo <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="checkout-footnote">Sesyon tès yo rete nan memwa sèvè a sèlman epi yo disparèt lè w rekòmanse sèvè sandbox lan.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer payment-footer">
+    <a class="wordmark footer-wordmark" href="index.html" aria-label="Tèt Sous, paj dakèy">
+      <span class="brand-mark" aria-hidden="true">t</span>
+      tèt sous<span class="wordmark-period">.</span>
+    </a>
+    <p>Sandbox lokal — pa gen peman reyèl.</p>
+    <a class="footer-back-link" href="index.html#shop">Retounen achte</a>
+  </footer>
+</body>
+</html>

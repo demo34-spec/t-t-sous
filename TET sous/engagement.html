@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ht">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef7ff">
+  <meta name="description" content="Dekouvri yon egzanp sou etap tretman dlo yo ak angajman Tèt Sous pou pran swen dlo.">
+  <title>Angajman nou — Tèt Sous</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="engagement-page">
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Tèt Sous, paj dakèy">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      tèt sous<span class="wordmark-period">.</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Louvri meni an" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navigasyon prensipal">
+      <a href="index.html#our-water">Dlo nou</a>
+      <a href="index.html#difference" aria-current="page">Angajman nou</a>
+      <a href="index.html#reviews">Pawòl nou</a>
+      <a class="nav-cta" href="index.html#shop">Chwazi dlo pa w <span aria-hidden="true">✓</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="engagement-hero">
+      <div class="engagement-hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Angajman nou</p>
+        <h1>Chak gout<br><span>merite swen.</span></h1>
+        <p>Bon dlo mande atansyon nan chak etap. Men yon ti istwa sou fason tretman dlo ka ede fè dlo pi pwòp anvan li pare pou moun sèvi avè l.</p>
+        <a class="button button-dark" href="#our-process">Gade etap yo <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="engagement-hero-art">
+        <img src="purification-process.svg" alt="Ilistrasyon: dlo pase nan twa etap, soti nan filtraj rive nan kontwòl kalite">
+        <span class="process-art-caption">Yon chemen ki mande swen, etap pa etap.</span>
+      </div>
+    </section>
+
+    <section class="engagement-story section-pad" id="our-process">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01 — Istwa yon gout dlo</p>
+          <h2>Soti nan sous la,<br><span>rive nan bon swen.</span></h2>
+        </div>
+        <p class="section-intro">Imajine yon gout dlo k ap fè yon ti vwayaj: yo retire patikil, yo trete dlo a, epi yo verifye kalite li. Se yon egzanp jeneral—etap reyèl yo dwe konfime ak ekip pwodiksyon an.</p>
+      </div>
+      <div class="process-steps">
+        <article class="process-step">
+          <span class="process-step-number">01</span>
+          <span class="process-step-icon" aria-hidden="true">◌</span>
+          <h3>Prepare dlo a</h3>
+          <p>Yo ka kite gwo patikil separe oswa sèvi ak yon premye filtè pou retire debri ki vizib.</p>
+        </article>
+        <article class="process-step">
+          <span class="process-step-number">02</span>
+          <span class="process-step-icon" aria-hidden="true">≋</span>
+          <h3>Filtre epi trete</h3>
+          <p>Filtraj adapte ak sous la ka retire pi piti patikil. Lòt tretman ka sèvi pou diminye mikwòb.</p>
+        </article>
+        <article class="process-step">
+          <span class="process-step-number">03</span>
+          <span class="process-step-icon" aria-hidden="true">✓</span>
+          <h3>Verifye kalite</h3>
+          <p>Mezi ak bon pratik ijyèn ede ekip la verifye dlo a anvan anbalaj ak distribisyon.</p>
+        </article>
+      </div>
+      <p class="process-disclaimer"><strong>Transparans:</strong> Etap ak ilistrasyon sa yo se egzanp edikatif, se pa yon sètifikasyon ni yon deskripsyon konfime sou enstalasyon Tèt Sous.</p>
+    </section>
+
+    <section class="live-water-section">
+      <div class="live-water-heading">
+        <div>
+          <p class="eyebrow">02 — Gade mezi yo bouje</p>
+          <h2>Ti tablo <span>demonstrasyon.</span></h2>
+        </div>
+        <p>Grafik sa yo chanje ak JavaScript pou montre kijan done yo ta ka parèt.</p>
+      </div>
+      <div class="live-demo-notice"><span aria-hidden="true">●</span><strong>Similasyon sèlman</strong> — valè yo se egzanp, yo pa soti nan detèktè oswa tès dlo an tan reyèl.</div>
+      <div class="live-chart-grid">
+        <article class="live-chart-card">
+          <div class="chart-card-heading">
+            <div><h3>Nivo pH</h3><p>Egzanp mezi asidite / alkalinite</p></div>
+            <span class="chart-value" id="ph-value">7.1</span>
+          </div>
+          <svg class="live-chart" id="ph-chart" viewBox="0 0 600 180" role="img" aria-label="Grafik demonstrasyon pou nivo pH">
+            <g class="chart-grid-lines"><path d="M30 30H590 M30 75H590 M30 120H590 M30 165H590"></path></g>
+            <polyline class="chart-line chart-line-ph" points=""></polyline>
+            <circle class="chart-point chart-point-ph" cx="0" cy="0" r="5"></circle>
+          </svg>
+          <div class="chart-axis-labels"><span>Pi bonè</span><span>Kounye a</span></div>
+          <p class="chart-update" id="ph-update" aria-live="polite">Ap prepare demonstrasyon an…</p>
+        </article>
+        <article class="live-chart-card">
+          <div class="chart-card-heading">
+            <div><h3>Troublay</h3><p>Egzanp endis twoub nan dlo</p></div>
+            <span class="chart-value" id="clarity-value">0.8</span>
+          </div>
+          <svg class="live-chart" id="clarity-chart" viewBox="0 0 600 180" role="img" aria-label="Grafik demonstrasyon pou endis twoub">
+            <g class="chart-grid-lines"><path d="M30 30H590 M30 75H590 M30 120H590 M30 165H590"></path></g>
+            <polyline class="chart-line chart-line-clarity" points=""></polyline>
+            <circle class="chart-point chart-point-clarity" cx="0" cy="0" r="5"></circle>
+          </svg>
+          <div class="chart-axis-labels"><span>Pi bonè</span><span>Kounye a</span></div>
+          <p class="chart-update" id="clarity-update" aria-live="polite">Ap prepare demonstrasyon an…</p>
+        </article>
+      </div>
+      <p class="chart-footnote">Pou evalye dlo tout bon, sèvi ak rezilta tès ki fèt ak bon ekipman epi pataje sous ak dat mezi yo.</p>
+    </section>
+
+    <section class="engagement-close">
+      <p class="eyebrow">Bon dlo. Pi bon demen.</p>
+      <h2>Nou kwè nan bon chwa,<br><span>ak bon jan transparans.</span></h2>
+      <a class="button button-outline" href="index.html">Retounen dèyè <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="index.html" aria-label="Tèt Sous, paj dakèy">
+      <span class="brand-mark" aria-hidden="true">t</span>
+      tèt sous<span class="wordmark-period">.</span>
+    </a>
+    <p>Bon dlo pou chak jou.</p>
+    <div class="footer-links"><a href="index.html#our-water">Dlo nou</a><a href="engagement.html">Angajman nou</a><a href="index.html#shop">Pwodwi yo</a></div>
+    <span class="copyright">© <span id="current-year"></span> Tèt Sous</span>
+  </footer>
+</body>
+</html>

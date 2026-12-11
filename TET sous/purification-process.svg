@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" role="img" aria-labelledby="title description">
+  <title id="title">Etap nan tretman dlo</title>
+  <desc id="description">Ilistrasyon twa resipyan ki montre dlo k ap pase nan etap preparasyon, filtraj ak verifikasyon.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dff4ff"/>
+      <stop offset="1" stop-color="#b9e5fa"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#72d1f3"/>
+      <stop offset="1" stop-color="#1389cf"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="13" stdDeviation="13" flood-color="#17699a" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect x="14" y="14" width="732" height="562" rx="38" fill="url(#background)"/>
+  <circle cx="650" cy="105" r="60" fill="#fff" opacity=".32"/>
+  <circle cx="95" cy="440" r="88" fill="#fff" opacity=".24"/>
+  <path d="M72 162c55-43 110-43 165 0s110 43 165 0 110-43 165 0 81 36 113 12" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".7"/>
+  <path d="M102 201h558" fill="none" stroke="#fff" stroke-dasharray="3 12" stroke-linecap="round" stroke-width="4" opacity=".75"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(82 190)">
+      <rect x="0" y="0" width="152" height="232" rx="24" fill="#fff" fill-opacity=".72" stroke="#fff" stroke-width="3"/>
+      <path d="M4 116h144v77a25 25 0 0 1-25 25H29a25 25 0 0 1-25-25z" fill="url(#water)" opacity=".88"/>
+      <path d="M4 116c24-13 43 13 68 0s44 13 76 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/>
+      <path d="M50 161c12-12 25-12 39 0s27 12 40 0" fill="none" stroke="#d8f6ff" stroke-linecap="round" stroke-width="5" opacity=".85"/>
+      <circle cx="43" cy="96" r="7" fill="#168cc9" opacity=".5"/>
+      <circle cx="82" cy="87" r="5" fill="#168cc9" opacity=".36"/>
+      <circle cx="112" cy="101" r="6" fill="#168cc9" opacity=".44"/>
+      <text x="76" y="264" fill="#11375d" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">PREPARE</text>
+      <text x="76" y="286" fill="#5b7d98" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Dlo a</text>
+    </g>
+    <g transform="translate(304 190)">
+      <rect x="0" y="0" width="152" height="232" rx="24" fill="#fff" fill-opacity=".72" stroke="#fff" stroke-width="3"/>
+      <path d="M4 89h144v104a25 25 0 0 1-25 25H29a25 25 0 0 1-25-25z" fill="url(#water)" opacity=".88"/>
+      <path d="M4 89c24-13 43 13 68 0s44 13 76 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/>
+      <path d="M36 118h80M36 140h80M36 162h80" stroke="#e8faff" stroke-linecap="round" stroke-width="8" opacity=".9"/>
+      <circle cx="52" cy="118" r="3" fill="#168cc9"/>
+      <circle cx="97" cy="140" r="3" fill="#168cc9"/>
+      <text x="76" y="264" fill="#11375d" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">FILTRE</text>
+      <text x="76" y="286" fill="#5b7d98" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Tretman</text>
+    </g>
+    <g transform="translate(526 190)">
+      <rect x="0" y="0" width="152" height="232" rx="24" fill="#fff" fill-opacity=".72" stroke="#fff" stroke-width="3"/>
+      <path d="M4 76h144v117a25 25 0 0 1-25 25H29a25 25 0 0 1-25-25z" fill="url(#water)" opacity=".88"/>
+      <path d="M4 76c24-13 43 13 68 0s44 13 76 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="76" cy="139" r="34" fill="#fff" fill-opacity=".2" stroke="#e9fbff" stroke-width="3"/>
+      <path d="m60 139 11 11 22-25" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      <text x="76" y="264" fill="#11375d" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">VERIFYE</text>
+      <text x="76" y="286" fill="#5b7d98" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Kalite</text>
+    </g>
+  </g>
+  <path d="M246 302h40m-11-11 11 11-11 11M468 302h40m-11-11 11 11-11 11" fill="none" stroke="#148ac7" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <text x="380" y="500" fill="#17648e" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2" text-anchor="middle">YON EGZANP EDUKATIF</text>
+</svg>
